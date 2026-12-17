@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" media="screen" href="./css/style.css">
+    <title>이것이 나의 HOME-PAGE다!</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">이 몸 등장!</div>
+      <nav class="navbar">
+        <ul id = "Menu" class = "Menu">
+            <li><a href="#hero">A</a></li>
+            <li><a href="#about">B</a></li>
+            <li><a href="#skills">C</a></li>
+            <li><a href="#projects">D</a></li>
+            <li><a href="#contact">E</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger-btn">
+       <span></span>
+       <span></span>
+       <span></span>
+      </button>
+    </header>
+    <main>
+    <section id="hero">
+        <p>그래, 바로 나다.</p>
+        <h2>신.수.용.</h2>
+    </section>
+    <section id="about">
+     <div>
+      <p>천상천하 유아독존.</p>
+     </div>
+     <div>
+      <p>신조차 모독하는 컴퓨터 공학부 소프트웨어 전공의 슈퍼 스타, 이곳에 강림.</p>
+     </div>
+     <div>
+      <h2>관심 있는 분야는 다음과 같다!!</h2>
+      <ul class="My_inform">
+            <li>COMPUTER-WEB-PROGRAMMING</li>
+            <li>BACK-END-ENGINEERING</li>
+            <li>WEB-SEVER-MANAGEMENT</li>
+      </ul>
+     </div>
+    </section>
+    <section id="skills">
+        <h2>다룰 수 있는 기술</h2>
+        <ul class="My_inform2">
+            <li>C_PLUS_PLUS</li>
+            <li>HyperText Markup Language</li>
+            <li>JAVA-SCRIPT</li>
+        </ul>
+        <h2>그야말로<span class="gang"> 강인.</span><span class="mu"> 무적.</span><span class="ci"> 최강.</span></h2>
+    </section>
+    <div></div>
+    <section id="projects">
+        <h2>이 몸의 업적들을 괄목하도록.</h2>
+        <div>
+        <article class="left">
+            <h3>리듬-게임</h3>
+            <img src="./images/image1.png" alt="Rhythm">
+            <p>순수 비주얼 스튜디오만을 사용하여 제작되었다.</p>
+        </article>
+        <article class="center">
+            <h3>Toss 홈페이지</h3>
+            <img src="./images/image2.png" alt="Toss">
+            <p>원본과 비교해서 약 73.74758293%의 싱크로율을 자랑한다!</p>
+            <h6>사실 무관</h6>
+        </article>
+        <article class="right">
+            <h3>회원 가입 창</h3>
+            <img src="./images/image3.png" alt="Sign in">
+            <p>모든 기능들이 100% 정상 작동한다!</p>
+        </article>
+        </div>
+    </section>
+    <section id="contact">
+    <div class="tabs">
+     <button class="tab-btn active" data-tab="c_about">전화번호</button>
+     <button class="tab-btn" data-tab="c_skills">지메일</button>
+     <button class="tab-btn" data-tab="c_projects">네이버 메일</button>
+    </div>
+
+     <section class="panel active" id="c_about">
+      <h3>555-5959</h3>
+     </section>
+     <section class="panel" id="c_skills">
+      <h3>ninethirtynine@gmail.com</h3>
+     </section>
+    <section class="panel" id="c_projects">
+     <h3>nineforty@naver.com</h3>
+    </section>
+    </section>
+    </main>
+    <footer>
+        <p class="animate__animated animate__fadeInUp animate__delay-5s">여기다는 뭐 쓰지? 어...앞, 앞으로도 파이팅!</p>
+    </footer>
+   <script src="./js/script.js"></script>
+  </body>
+</html>

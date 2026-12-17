@@ -1,0 +1,218 @@
+*{
+    margin:0;
+}
+header{
+    background-color:red;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+header .logo{
+    font-size: 22px;
+    font-weight: 800;
+    margin-left:2%;
+    align-items: center;
+}
+header .hamburger{
+    margin-right:2%;
+    align-items: center;
+}
+header nav ul{
+   display: flex;
+   list-style: none;
+   font-size: 22px;
+}
+header nav ul a{
+    text-decoration: none;
+    display: block;
+}
+header nav ul li{
+    flex-flow: row nowrap;
+    justify-content: center;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  padding: 1rem;
+}
+.Menu {
+  display: flex;
+  list-style: none;
+  gap: 150px;
+  margin: 0;
+  padding: 0;
+}
+.Menu a {
+  color: white;
+  text-decoration: none;
+}
+.hamburger {
+  display: none;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+.hamburger span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background-color: white;
+  border-radius: 3px;
+}
+div p{
+    margin:0;
+}
+.My_inform li{
+    color:crimson;
+    font-weight: 700;
+}
+.My_inform2 li{
+    color:violet;
+    font-weight: 700;
+}
+#projects h2{
+    text-align: center;
+    color:crimson;
+}
+#projects div{
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    display: flex;
+}
+.left{
+    width:300px;
+    margin-left: 5%;
+    justify-content: left;
+    flex-flow: row nowrap;
+}
+.left img{
+    width:300px;
+    height:200px;
+}
+.right{
+    width:300px;
+    margin-right: 5%;
+    justify-content: right;
+    flex-flow: row nowrap;
+}
+.right img{
+    width:300px;
+    height:200px;
+}
+.center{
+    width:300px;
+    margin-left: 2%;
+    margin-right: 2%;
+    justify-content: center;
+    flex-flow: row nowrap;
+}
+.center img{
+    width:300px;
+    height:200px;
+}
+#hero{
+    background-color:orange;
+}
+#about{
+    background-color:yellow;
+}
+#skills{
+    background-color:green;
+}
+#projects{
+    background-color:blue;
+    color:gold;
+}
+#contact{
+    background-color:indigo;
+    color:white;
+}
+footer{
+    background-color:rgb(128, 0, 128);
+    color:rgb(167, 29, 167);
+}
+
+.tabs { display: flex; gap: 6px; }
+
+.tab-btn {
+  padding: 10px 20px; border: 0; border-radius: 8px;
+  background: #f1f2f4; color: #666; cursor: pointer;
+}
+.tab-btn.active { background: #1b1f2a; color: #f7df1e; }
+
+.panel { display: none; padding: 24px; }
+.panel.active {
+  display: block;
+  animation: fadeUp 0.4s;
+}
+
+@keyframes Hype1 {
+  0%, 33.33%, 100% { transform: translateY(0); color:red;}
+  16.66%      { transform: translateY(15px); color:darkred;}
+}
+
+@keyframes Hype2 {
+  33.33%, 66.66%, 100% { transform: translateY(0); color:gold;}
+  50%      { transform: translateY(15px); color:darkgoldenrod;}
+}
+
+@keyframes Hype3 {
+  66.66%, 100% { transform: translateY(0); color:blue;}
+  83.33%      { transform: translateY(15px); color:darkblue;}
+}
+
+.gang{ 
+    color:red;
+    animation: Hype1 1.2s infinite; 
+}
+
+.mu{ 
+    color:gold;
+    animation: Hype2 1.2s infinite; 
+}
+
+.ci{ 
+    color:blue;
+    animation: Hype3 1.2s infinite; 
+}
+
+@media screen and (max-width: 768px) {
+#projects div{
+    flex-direction: column;
+    align-items: center
+    
+}
+#projects div article{
+    margin:0;
+}
+.navbar{
+    width:100%;
+}
+.hamburger {
+    display: flex;
+    flex-direction: column;
+}
+.Menu {
+    display: none;
+    flex-direction: column;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    padding: 20px;
+    box-sizing: border-box;
+    gap:20px;
+    position: absolute;
+}
+   .Menu.active {
+    display: flex;
+  }
+}
